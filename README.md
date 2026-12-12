@@ -21,11 +21,12 @@ Destina-se a qualquer pessoa, em contextos informais de lazer ou durante pausas 
 
 [Referências conceptuais, artísticas e de design que sustentam o conceito. Para cada uma: link ou imagem + uma frase sobre o que se retira dela.]
 
-- **[Claude Shannon / The Ultimate Machine](https://link)** — caixas interativas que "respondem" fisicamente ao utilizador abrindo uma tampa com um mecanismo interno, criando a ilusão de intenção, autonomia e humor num objeto aparentemente inanimado.
+- **[Claude Shannon / The Ultimate Machine](https://youtu.be/gNa9v8Z7Rac?si=MktzS0L7I9v8Jlt_)** — caixas interativas que "respondem" fisicamente ao utilizador abrindo uma tampa com um mecanismo interno, criando a ilusão de intenção, autonomia e humor num objeto aparentemente inanimado.
 
-- **[Jack-in-the-box](https://link)** — Sustenta a mecânica da antecipação e revelação: manter o elemento oculto numa estrutura fechada e libertá-lo apenas no momento certo para maximizar a surpresa do utilizador
+- **[Jack-in-the-box](https://en.wikipedia.org/wiki/Jack-in-the-box)** — Sustenta a mecânica da antecipação e revelação: manter o elemento oculto numa estrutura fechada e libertá-lo apenas no momento certo para maximizar a surpresa do utilizador
 
 ![Referência visual](media/referencia-01.jpg)
+![Referência visual](media/referencia-02.jpg)
 
 ## c) Inputs / Outputs
 
