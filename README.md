@@ -127,8 +127,9 @@ Rock Paper Scissors Using Arduino UNO and Servo Motor || Rock Paper Scissors Gam
 
 ![Protótipo em uso](media/prototipo-01.jpeg)
 ![Protótipo em uso](media/prototipo-02.jpeg)
-![Protótipo em uso](media/prototipo-03.jpeg)
 ![Protótipo em uso](media/prototipo-04.jpeg)
+![Protótipo em uso](media/prototipo-03.jpeg)
+
 
 **Vídeo:** [https://youtu.be/Yhw4aP_CGjk]
 
