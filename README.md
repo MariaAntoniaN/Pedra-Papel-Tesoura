@@ -1,6 +1,6 @@
 # Pedra, Papel e Tesoura
 
-> [Uma frase que descreve o objeto: «Um objeto que revela uma jogada aleatória de Pedra, Papel ou Tesoura quando deteta a aproximação de uma mão a menos de 20 cm, para proporcionar um duelo surpresa contra uma máquina física.»]
+> «Um objeto que revela uma jogada aleatória de Pedra, Papel ou Tesoura quando deteta a aproximação de uma mão a menos de 20 cm, para proporcionar um duelo surpresa contra uma máquina física.»
 
 ![Fotografia principal do protótipo](media/foto-principal.jpeg)
 
@@ -19,7 +19,6 @@ Destina-se a qualquer pessoa, em contextos informais de lazer ou durante pausas 
 
 ## b) Referências
 
-[Referências conceptuais, artísticas e de design que sustentam o conceito. Para cada uma: link ou imagem + uma frase sobre o que se retira dela.]
 
 - **[Claude Shannon / The Ultimate Machine](https://youtu.be/gNa9v8Z7Rac?si=MktzS0L7I9v8Jlt_)** — caixas interativas que "respondem" fisicamente ao utilizador abrindo uma tampa com um mecanismo interno, criando a ilusão de intenção, autonomia e humor num objeto aparentemente inanimado.
 
@@ -44,7 +43,6 @@ Destina-se a qualquer pessoa, em contextos informais de lazer ou durante pausas 
 
 ## Esquema do circuito
 
-[Esquema desenhado (Tinkercad, Fritzing ou à mão) e/ou fotografia legível da montagem. Indicar os pinos usados.]
 
 ![Esquema do circuito](media/esquema.png)
 
@@ -61,14 +59,8 @@ Destina-se a qualquer pessoa, em contextos informais de lazer ou durante pausas 
 
 ### Como funciona
 
-[Explicar a lógica: o que acontece no `setup()` (uma vez) e a cada volta do `loop()`. Pode ser texto, fluxograma ou pseudocódigo.]
 
 ```text
-SE [condição, ex.: valor do sensor < limiar]
-ENTÃO [ação, ex.: liga o LED]
-SENÃO [ação, ex.: desliga o LED]
-
-
 ANTES DO SETUP
 Indicação dos pins aos quais os servos e o sensor estão ligados;  
 Indicação do tempo e do ângulo de abertura e fecho da tampa; 
@@ -85,21 +77,20 @@ Criação de uma função que mede a distância em centímetros.
 LOOP
 Mede a distância com a função anterior e envia o valor para o Monitor Série.
 SE [houver uma leitura válida, maior que 0 cm, e a distância for menor ou igual a 20 cm] 
-ENTÃO
-Escolhe um ângulo aleatório entre 0, 90 e 180, diferente do último utilizado;
-Roda o servo seletor para o ângulo escolhido e guarda esse ângulo;
-Abre a tampa, numa ângulo de 60º;
-Mantém a tampa aberta durante 3000 ms;
-Fecha a tampa até ao ângulo de 0º;
-Espera 1000 ms para voltar a repetir o ciclo.
-SENÃO 
+	ENTÃO
+	Escolhe um ângulo aleatório entre 0, 90 e 180, diferente do último utilizado;
+	Roda o servo seletor para o ângulo escolhido e guarda esse ângulo;
+	Abre a tampa, numa ângulo de 60º;
+	Mantém a tampa aberta durante 3000 ms;
+	Fecha a tampa até ao ângulo de 0º;
+	Espera 1000 ms para voltar a repetir o ciclo.
+	SENÃO 
 	Espera 100 ms e volta a medir.
 ```
 
 
 ### Calibração
 
-[Valores lidos no Serial Monitor e limiares escolhidos.]
 
 | Situação | Valor lido |
 |----------|-----------:|
@@ -115,15 +106,12 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 ## e) Referências técnicas
 
 
-- **[
-Rock Paper Scissors Using Arduino UNO and Servo Motor || Rock Paper Scissors Game || Arduino Project ](https://youtu.be/ml_ZPaIL0-o?si=7RcAQRA4uthnS5Ye)** — Este tutorial foi utilizado como principal referência para o desenvolvimento deste projeto. Aproveitámos o circuito, na construção das estruturas de cartão e maior parte do código.
+- **[Rock Paper Scissors Using Arduino UNO and Servo Motor || Rock Paper Scissors Game || Arduino Project ](https://youtu.be/ml_ZPaIL0-o?si=7RcAQRA4uthnS5Ye)** — Este tutorial foi utilizado como principal referência para o desenvolvimento deste projeto. Aproveitámos o circuito, na construção das estruturas de cartão e maior parte do código.
 
 - **[DIY Mini Smart Dustbin Using Arduino | Automatic Lid Opens on Hand Detection!🗑✨](https://youtu.be/whoqckyTrw0?si=o_k-I60MCg_jW77m)** — Após a sugestão do professor de fazer com que os valores saíssem de uma caixa , utilizámos este tutorial como base para decidir como iríamos abrir a caixa. Aproveitámos a estrutura em cartão, o circuito e partes do código.
 
 
 ## Registo do protótipo
-
-[Fotografias do protótipo e vídeo de demonstração (máx. 60 s).]
 
 ![Protótipo em uso](media/prototipo-01.jpeg)
 ![Protótipo em uso](media/prototipo-02.jpeg)
